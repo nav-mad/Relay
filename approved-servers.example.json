@@ -1,0 +1,5 @@
+{
+  "guacamole": "https://gateway.example.org/guacamole",
+  "identityProviders": ["https://dex.example.org"],
+  "signInAssets": []
+}
